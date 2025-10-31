@@ -1,0 +1,40 @@
+body{
+  font-family: Arial, Tahoma, sans-serif;
+  background:#f4f6f8;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  margin:0;
+}
+.card{
+  background:#fff;
+  padding:20px 24px;
+  border-radius:10px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.07);
+  width:360px;
+  direction:rtl;
+  text-align:right;
+}
+h2{text-align:center; margin-bottom:12px;}
+input, textarea{
+  width:100%;
+  padding:10px;
+  margin-top:6px;
+  border-radius:6px;
+  border:1px solid #ddd;
+  font-size:14px;
+  box-sizing:border-box;
+}
+textarea{min-height:80px; resize:vertical;}
+button{
+  margin-top:12px;
+  width:100%;
+  padding:10px;
+  border-radius:8px;
+  border:none;
+  background:#0b74da;
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+}
